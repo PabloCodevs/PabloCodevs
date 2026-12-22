@@ -6,7 +6,7 @@
 </div>
 
 ### Sobre mí
-Desarrollador de Aplicaciones Web (**DAW**). Trabajo con **Angular** e **Ionic** en entorno profesional y estoy construyendo proyectos propios para consolidar arquitectura, reactividad y una base sólida en **Java, Spring Boot y SQL**.
+Desarrollador de Aplicaciones Web (**DAW**). En el trabajo uso **Angular** e **Ionic**, y por mi cuenta estoy haciendo proyectos para ganar soltura con **TypeScript**, **Java**, **Spring Boot** y **SQL**.
 
 - **Enfoque actual:** Angular moderno (Signals, RxJS, arquitectura limpia)
 - **Siguiente paso:** APIs REST con Java/Spring Boot y modelado SQL
