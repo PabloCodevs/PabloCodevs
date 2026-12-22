@@ -3,6 +3,12 @@
 # PabloCodevs
 **Frontend Developer · Angular & Ionic**
 
+<p>
+  <a href="https://www.linkedin.com/in/pablocodevs/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-1e293b?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>
+</p>
+
 </div>
 
 ### Sobre mí
@@ -10,9 +16,7 @@ Desarrollador de Aplicaciones Web (**DAW**). En el trabajo uso **Angular** e **I
 
 - **Enfoque actual:** Angular moderno (Signals, RxJS, arquitectura limpia)
 - **Siguiente paso:** APIs REST con Java/Spring Boot y modelado SQL
-<a href="https://www.linkedin.com/in/pablocodevs/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/LinkedIn-1e293b?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-</a>
+
 ---
 
 ### Stack principal
