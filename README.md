@@ -1,48 +1,14 @@
-<div align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:2563eb&height=200&section=header&text=PabloCodevs&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer&descAlignY=58&descSize=18" 
-    width="100%"
-  />
-</div>
+# PabloCodevs
 
-Desarrollador de Aplicaciones Web (DAW).
-Actualmente trabajo con Angular e Ionic en un entorno profesional, y durante
-la formación también he trabajado con Vue, TypeScript, Java y PHP.
+Desarrollador de Aplicaciones Web (DAW) enfocado en **Frontend con Angular y TypeScript** (con experiencia laboral en Angular e Ionic), construyendo base complementaria en **Java, Spring Boot y SQL**.
 
-<h3>Actualmente</h3>
-<ul>
-  <li>Aplicando Angular e Ionic en un entorno empresarial</li>
-  <li>Afianzando TypeScript y buenas prácticas de frontend</li>
-  <li>Preparando mis primeros proyectos públicos</li>
-</ul>
+- **Enfoque actual:** Angular moderno (Signals, RxJS, arquitectura) y proyectos propios con historial de commits limpio.
+- **Ampliando:** APIs con Java/Spring Boot y modelado/consultas SQL.
+- **LinkedIn:** [linkedin.com/in/pablocodevs](https://www.linkedin.com/in/pablocodevs)
 
-<h3>Frontend</h3>
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,angular" align="top" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" width="48" height="48" style="background-color: #1a1b26; border-radius: 10px; padding: 6px;" align="top" alt="Ionic" />
-</p>
+## Stack principal
+`Angular` · `TypeScript` · `RxJS` · `Ionic` · `Java` · `SQL` · `Git/GitHub` · `Docker` · `Figma`
 
-
-<h3>Backend</h3>
-<img src="https://skillicons.dev/icons?i=java,php,mysql" />
-
-<h3>Sistemas Informáticos</h3>
-<img src="https://skillicons.dev/icons?i=windows,ubuntu,debian,kali,docker" />
-
-<h3>Entornos de Desarrollo y Herramientas</h3>
-<img src="https://skillicons.dev/icons?i=vscode,idea,eclipse,pycharm,git,github,postman" />
-
-<h3>Diseño</h3>
-<img src="https://skillicons.dev/icons?i=figma" />
-
-<h3>Contacto</h3>
-<a href="https://www.linkedin.com/in/pablocodevs" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-<div align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:2563eb&height=100&section=footer" 
-    width="100%"
-  />
-</div>
+## Repositorios fijados (en construcción)
+- **[Proyecto Angular]** — Réplica independiente con arquitectura por capas, manejo de estados/errores y README con ejecución local.
+- **[Proyecto Fullstack]** — Frontend Angular + API Java/Spring Boot + SQL (cuando esté listo para enseñar).
