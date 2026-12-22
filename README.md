@@ -1,9 +1,8 @@
 <div align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:2563eb&height=180&section=header&text=PabloCodevs&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Angular%20%26%20Ionic&descAlignY=58&descSize=18" 
-    width="100%"
-    alt="PabloCodevs banner"
-  />
+
+# PabloCodevs
+**Frontend Developer · Angular & Ionic**
+
 </div>
 
 ### Sobre mí
@@ -43,11 +42,3 @@ Desarrollador de Aplicaciones Web (**DAW**). Trabajo con **Angular** e **Ionic**
   <img src="https://img.shields.io/badge/Postman-1e293b?style=flat-square&logo=postman&logoColor=FF6C37" alt="Postman" />
   <img src="https://img.shields.io/badge/Figma-1e293b?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" />
 </p>
-
-<div align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:2563eb&height=90&section=footer" 
-    width="100%"
-    alt="Footer"
-  />
-</div>
